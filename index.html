@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <script>
+        alert("Holiss");
+    </script>
+
+    <script src="script.js"></script>
+
+</head>
+<body>
+
+    <button onclick="mostrarMensaje()">Probar js Interno</button>
+    <script>
+   function mostrarMensaje() {
+     alert("Andrea, Interno");
+     console.log("Clic  :) ");
+    }
+    </script>
+
+    <button onclick="ejecutarExterno()">Probar js Externo</button>
+    
+
+
+    <button onclick="alert('Ni idea, Inline')">Probar JS Inline</button>
+
+</body>
+</html>
